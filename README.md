@@ -1,11 +1,56 @@
-<div align="center">
+# 🇮🇳 GovConnect India
+### Unified Government Services & Interoperability Portal
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+GovConnect India is a unified digital government services platform designed to simplify access to government services and improve coordination between citizens and government departments.
 
-  <h1>Built with AI Studio</h2>
+The platform provides separate login facilities for citizens and department officers, enabling secure access to services, application tracking, and department-level application management.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🚀 Features
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 👤 Citizen Portal
+- Citizen login and authentication.
+- Access to government services.
+- Submit and track applications.
+- View application status.
+- Secure access to citizen dashboard.
 
-</div>
+### 🏢 Department Officer Portal
+- Separate department officer login.
+- View assigned applications.
+- Manage department-specific application queues.
+- View application details.
+- Update application status.
+
+### 🔐 Security Features
+- Role-based authentication and authorization.
+- Server-side role verification.
+- Department-scoped officer authorization.
+- Protected routes and session management.
+- Prevention of unauthorized cross-role access.
+
+## 💻 Project Overview
+
+**Project Name:** GovConnect India
+
+**Project Type:** Web-Based Application
+
+**Domain:** E-Governance
+
+**Purpose:** To provide a unified platform for government services, citizen interaction, and departmental coordination.
+
+## 🖥️ Application Interface
+
+The application includes:
+
+1. Citizen Login
+2. Department Officer Login
+3. Citizen Dashboard
+4. Officer Dashboard
+5. Application Management
+6. Application Tracking
+
+## 🔒 Key Security Safeguards
+
+- Users are redirected to the sign-in page if they are not authenticated.
+- Citizens and officers have separate access permissions.
+- Officers can
