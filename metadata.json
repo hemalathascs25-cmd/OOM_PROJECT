@@ -1,0 +1,6 @@
+{
+  "name": "GovConnect India",
+  "description": "Unified Government Services Portal demonstrating cross-department interoperability and consent-based citizen data sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
